@@ -1,0 +1,525 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.1) transparent;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+/* ===== 3D SCENE ===== */
+.perspective-container {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* ===== SHIMMER ANIMATION ===== */
+@keyframes shimmer {
+  100% { left: 200%; }
+}
+
+/* ===== GLASSMORPHISM EFFECTS ===== */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.glass-panel-glow {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== TEXT GLOW ===== */
+.text-glow {
+  text-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+}
+
+/* ===== GLOW ORB ===== */
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+  opacity: 0.5;
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* ===== LEGACY CLASSES ===== */
+.gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.card-hover { transition: all 0.3s ease; }
+.card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.02); }
+.btn-primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); transition: all 0.3s ease; }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3); }
+.fade-in-up { animation: fadeInUp 0.6s ease-out; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.product-image-card { width: 100%; height: 200px; object-fit: cover; border-radius: 12px 12px 0 0; }
+.sidebar { transition: all 0.3s ease; }
+.stat-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.stat-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+.active-tab { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+.product-image { width: 50px; height: 50px; object-fit: cover; border-radius: 8px; }
+.image-preview { width: 100px; height: 100px; object-fit: cover; border-radius: 8px; border: 2px solid #e5e7eb; }
+
+/* =============================================
+   LIGHT THEME - CORREGIDO Y MEJORADO
+   ============================================= */
+
+html.light body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* --- Fondos oscuros se convierten en claros --- */
+html.light .bg-slate-950,
+html.light .bg-\[\#020617\],
+html.light .bg-slate-900 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-gray-900,
+html.light .dark\:bg-gray-800,
+html.light .dark\:bg-gray-900 {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+html.light .bg-gray-800,
+html.light .dark\:bg-gray-800 {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+html.light .dark\:bg-gray-700 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* --- Bordes oscuros a claros --- */
+html.light .border-white\/10,
+html.light .border-white\/5,
+html.light .border-white\/\[0\.04\] {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light .border-white\/20,
+html.light .border-white\/25,
+html.light .border-white\/45 {
+  border-color: rgba(15, 23, 42, 0.15) !important;
+}
+
+html.light .border-purple-500\/30 {
+  border-color: rgba(147, 51, 234, 0.35) !important;
+}
+
+html.light hr,
+html.light .border-t-white\/10,
+html.light .border-t-white\/5,
+html.light .border-b-white\/10,
+html.light .border-b-white\/5 {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+html.light .divide-white\/5 {
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light .divide-white\/5 > * {
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light .dark\:border-gray-700,
+html.light .dark\:border-gray-600 {
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+/* --- Textos: slate claro a oscuro --- */
+html.light .text-white:not(.no-light-override):not(button.bg-gradient-to-r):not(button.bg-gradient-to-tr):not(.bg-gradient-to-r):not(.bg-gradient-to-tr),
+html.light .text-slate-100:not(.no-light-override),
+html.light .text-slate-200:not(.no-light-override),
+html.light .text-slate-300:not(.no-light-override) {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-400:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light .dark\:text-white:not(.no-light-override) {
+  color: #1e293b !important;
+}
+
+html.light .dark\:text-gray-200:not(.no-light-override) {
+  color: #1e293b !important;
+}
+
+html.light .dark\:text-gray-300:not(.no-light-override) {
+  color: #334155 !important;
+}
+
+html.light .dark\:text-gray-400:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light .dark\:text-gray-500:not(.no-light-override) {
+  color: #64748b !important;
+}
+
+/* --- Los textos dentro de glass-panel necesitan oscurecerse --- */
+html.light .glass-panel .text-white:not(.no-light-override):not(button.bg-gradient-to-r):not(button.bg-gradient-to-tr):not(.bg-gradient-to-r):not(.bg-gradient-to-tr) {
+  color: #1e293b !important;
+}
+
+html.light .glass-panel .text-slate-200:not(.no-light-override),
+html.light .glass-panel .text-slate-300:not(.no-light-override) {
+  color: #334155 !important;
+}
+
+html.light .glass-panel .text-slate-400:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light .glass-panel .text-slate-500:not(.no-light-override) {
+  color: #64748b !important;
+}
+
+/* --- Textos dentro de glass-panel-glow --- */
+html.light .glass-panel-glow .text-white:not(.no-light-override):not(button.bg-gradient-to-r):not(button.bg-gradient-to-tr):not(.bg-gradient-to-r):not(.bg-gradient-to-tr) {
+  color: #1e293b !important;
+}
+
+html.light .glass-panel-glow .text-slate-200:not(.no-light-override),
+html.light .glass-panel-glow .text-slate-300:not(.no-light-override) {
+  color: #334155 !important;
+}
+
+html.light .glass-panel-glow .text-slate-400:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light .glass-panel-glow .text-slate-500:not(.no-light-override) {
+  color: #64748b !important;
+}
+
+/* --- Headings --- */
+html.light h1:not(.no-light-override),
+html.light h2:not(.no-light-override),
+html.light h3:not(.no-light-override),
+html.light h4:not(.no-light-override),
+html.light h5:not(.no-light-override),
+html.light h6:not(.no-light-override) {
+  color: #0f172a !important;
+}
+
+/* --- Excepciones: elementos con texto blanco forzado --- */
+html.light .no-light-override,
+html.light .no-light-override * {
+  color: #ffffff !important;
+}
+
+html.light button.bg-gradient-to-r,
+html.light button.bg-gradient-to-tr,
+html.light button.bg-purple-600,
+html.light button.bg-indigo-600,
+html.light button.bg-emerald-600,
+html.light button.bg-rose-600,
+html.light button.bg-blue-600,
+html.light button.bg-amber-600,
+html.light button.bg-green-600,
+html.light button.bg-teal-600,
+html.light button.bg-orange-600,
+html.light button.bg-red-600,
+html.light button.bg-slate-600,
+html.light button.bg-gradient-to-r *,
+html.light button.bg-gradient-to-tr *,
+html.light button.bg-purple-600 *,
+html.light button.bg-indigo-600 *,
+html.light .bg-gradient-to-r.text-white,
+html.light .bg-gradient-to-tr.text-white,
+html.light .bg-purple-600.text-white,
+html.light .bg-indigo-600.text-white,
+html.light section.bg-gradient-to-r *,
+html.light section.bg-gradient-to-tr * {
+  color: #ffffff !important;
+}
+
+/* --- Etiquetas y badges que deben preservarse --- */
+html.light .bg-purple-500\/10 {
+  background-color: rgba(147, 51, 234, 0.1) !important;
+}
+
+html.light .bg-purple-950\/40,
+html.light .bg-purple-950\/20 {
+  background-color: rgba(147, 51, 234, 0.08) !important;
+}
+
+/* --- Glass panels en modo claro --- */
+html.light .glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+}
+
+html.light .glass-panel-glow {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(147, 51, 234, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(147, 51, 234, 0.12), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+}
+
+html.light .glass-pill {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+/* --- Inputs y selects en modo claro --- */
+html.light input.bg-slate-950\/80,
+html.light select.bg-slate-950\/80,
+html.light textarea.bg-slate-950\/80 {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: rgba(15, 23, 42, 0.15) !important;
+}
+
+html.light input.bg-slate-950\/80::placeholder,
+html.light textarea.bg-slate-950\/80::placeholder {
+  color: #94a3b8 !important;
+}
+
+html.light input.bg-slate-950\/50,
+html.light select.bg-slate-950\/50 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  color: #0f172a !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+}
+
+/* --- Sidebar en modo claro --- */
+html.light .sidebar,
+html.light aside {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light aside .text-white:not(.no-light-override) {
+  color: #1e293b !important;
+}
+
+html.light aside .text-slate-400:not(.no-light-override),
+html.light aside .text-slate-500:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light aside .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light aside .bg-slate-950\/40,
+html.light aside .bg-slate-950\/20,
+html.light aside .bg-slate-950\/50 {
+  background-color: rgba(255, 255, 255, 0.6) !important;
+  border-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light aside .bg-slate-950\/50 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+html.light aside button:hover {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+/* --- Header en modo claro --- */
+html.light header {
+  background: rgba(255, 255, 255, 0.8) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* --- Sticky header de dashboards --- */
+html.light .bg-slate-950\/60 {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border-bottom-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light .bg-slate-950\/30 {
+  background: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* --- Botón de theme toggle --- */
+html.light .bg-purple-950\/20 {
+  background-color: rgba(147, 51, 234, 0.08) !important;
+}
+
+/* --- Parallax viewport en light --- */
+html.light #parallax-viewport {
+  background-color: #f1f5f9 !important;
+}
+
+/* --- Modales y overlays --- */
+html.light .bg-slate-950\/80 {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+}
+
+/* --- Navbar del Home en light --- */
+html.light nav .text-slate-400:not(.no-light-override) {
+  color: #475569 !important;
+}
+
+html.light nav .text-slate-300:not(.no-light-override) {
+  color: #334155 !important;
+}
+
+/* --- Tablas DataTable en light --- */
+html.light .bg-slate-950\/80.text-white {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+/* --- Colores de acento preservados --- */
+html.light .text-purple-400:not(.no-light-override) {
+  color: #7c3aed !important;
+}
+
+html.light .text-emerald-400:not(.no-light-override) {
+  color: #059669 !important;
+}
+
+html.light .text-rose-400:not(.no-light-override) {
+  color: #e11d48 !important;
+}
+
+html.light .text-amber-400:not(.no-light-override) {
+  color: #d97706 !important;
+}
+
+html.light .text-teal-400:not(.no-light-override) {
+  color: #0d9488 !important;
+}
+
+html.light .text-cyan-400:not(.no-light-override) {
+  color: #0891b2 !important;
+}
+
+html.light .text-blue-400:not(.no-light-override) {
+  color: #2563eb !important;
+}
+
+html.light .text-green-400:not(.no-light-override) {
+  color: #16a34a !important;
+}
+
+html.light .text-orange-400:not(.no-light-override) {
+  color: #ea580c !important;
+}
+
+/* --- Fondos con opacidad para tarjetas --- */
+html.light .bg-white\/5 {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+html.light .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+}
+
+html.light .bg-white\/\[0\.02\] {
+  background-color: rgba(15, 23, 42, 0.02) !important;
+}
+
+html.light .bg-slate-900\/60,
+html.light .bg-slate-950\/40 {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* --- Footer en modo claro --- */
+html.light footer .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light footer .text-white:not(.no-light-override) {
+  color: #0f172a !important;
+}
+
+/* --- Ajustes para labels e inputs de formularios --- */
+html.light .text-slate-400.uppercase.tracking-wider {
+  color: #475569 !important;
+}
+
+/* --- Nav del sidebar (bg-white/10 cuando activo) --- */
+html.light .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+html.light .bg-white\/\[0\.02\] {
+  background-color: rgba(15, 23, 42, 0.03) !important;
+}
+
+html.light .hover\:bg-white\/\[0\.02\]:hover {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+html.light .hover\:bg-white\/5:hover {
+  background-color: rgba(15, 23, 42, 0.04) !important;
+}
+
+/* --- Placeholder en inputs --- */
+html.light .placeholder-slate-500::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* --- Tooltip y overlays --- */
+html.light .bg-slate-950\/80.backdrop-blur-lg {
+  background-color: rgba(15, 23, 42, 0.5) !important;
+}
+
+/* --- Cards de DataTable --- */
+html.light .glass-panel .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .glass-panel .text-slate-200 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
