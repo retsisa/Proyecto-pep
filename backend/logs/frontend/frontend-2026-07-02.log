@@ -1,0 +1,361 @@
+
+=======================================================
+[2026-07-01 20:48:55.977] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"alex\",\"password\":\"qwerty\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 20:49:01.395] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"Alex\",\"password\":\"qwerty\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 20:50:45.486] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 20:51:00.092] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/dashboard-cliente
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 20:51:01.700] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 20:52:49.222] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:03:04.854] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:04:43.230] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:05:45.682] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:06:36.813] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:07:16.330] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:07:29.987] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:08:16.822] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:08:23.401] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/
+Navegador: Chrome
+SO: Windows
+Usuario: Alex (cliente, ID: 6)
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:25.787] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:30.388] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:42.883] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:49.091] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:50:26.208] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin@comercializadora.xyz\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:50:30.668] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin@comercializadora.xyz\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-01 21:52:22.074] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=2def172c:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:56.813] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/login
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+=======================================================
+
+=======================================================
+[2026-07-02 19:55:30.883] INFO EN FRONTEND
+=======================================================
+Mensaje: Frontend logger inicializado
+URL: http://localhost:5173/login
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:25.050] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:30.138] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:34.648] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin@comercializadora.xyz\",\"password\":\"admin123\"}"
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:35.401] ERROR EN FRONTEND
+=======================================================
+Mensaje: HTTP 401: Credenciales inválidas
+Stack: AxiosError: Request failed with status code 401
+        at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1441:12)
+        at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=1d9cb3aa:1845:7)
+URL: http://localhost:5173/login
+Componente: API Interceptor
+Navegador: Chrome
+SO: Windows
+Usuario: No autenticado
+Respuesta: {"error":"Credenciales inválidas"}
+Código HTTP: 401
+Payload: "{\"username\":\"admin@comercializadora.xyz\",\"password\":\"admin123\"}"
+=======================================================

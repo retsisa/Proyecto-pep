@@ -1,0 +1,3440 @@
+
+=======================================================
+[2026-07-01 20:32:52.419] INFO EN BACKEND
+=======================================================
+Mensaje: Servidor backend iniciado en puerto 3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:32:52.428] INFO EN BACKEND
+=======================================================
+Mensaje: API disponible en http://localhost:3000/api
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:32:52.431] INFO EN BACKEND
+=======================================================
+Mensaje: WebSocket disponible en ws://localhost:3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:32:52.435] INFO EN BACKEND
+=======================================================
+Mensaje: Logs backend: logs/backend/
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:32:52.517] INFO EN BACKEND
+=======================================================
+Mensaje: Conexión a MySQL establecida correctamente
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:16.626] WARN EN BACKEND
+=======================================================
+Endpoint: GET /api
+Mensaje: Ruta no encontrada: GET /api
+Stack: Error: Ruta no encontrada: GET /api
+        at notFound (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\middleware\errorHandler.js:15:15)
+        at Layer.handle [as handle_request] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\layer.js:95:5)
+        at trim_prefix (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:328:13)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:286:9
+        at router.process_params (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:346:12)
+        at next (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:280:10)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:646:15
+IP: ::1
+Archivo: errorHandler.js:15
+Severidad: WARN
+Tipo: Ruta no Encontrada
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:16.642] WARN EN BACKEND
+=======================================================
+Endpoint: GET /api
+Mensaje: HTTP 404 - 20ms
+IP: ::1
+Severidad: WARN
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:16.755] WARN EN BACKEND
+=======================================================
+Endpoint: GET /favicon.ico
+Mensaje: Ruta no encontrada: GET /favicon.ico
+Stack: Error: Ruta no encontrada: GET /favicon.ico
+        at notFound (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\middleware\errorHandler.js:15:15)
+        at Layer.handle [as handle_request] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\layer.js:95:5)
+        at trim_prefix (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:328:13)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:286:9
+        at router.process_params (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:346:12)
+        at next (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:280:10)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\server.js:56:3
+IP: ::1
+Archivo: errorHandler.js:15
+Severidad: WARN
+Tipo: Ruta no Encontrada
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:16.758] WARN EN BACKEND
+=======================================================
+Endpoint: GET /favicon.ico
+Mensaje: HTTP 404 - 3ms
+IP: ::1
+Severidad: WARN
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:25.692] WARN EN BACKEND
+=======================================================
+Endpoint: GET /
+Mensaje: Ruta no encontrada: GET /
+Stack: Error: Ruta no encontrada: GET /
+        at notFound (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\middleware\errorHandler.js:15:15)
+        at Layer.handle [as handle_request] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\layer.js:95:5)
+        at trim_prefix (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:328:13)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:286:9
+        at router.process_params (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:346:12)
+        at next (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:280:10)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\server.js:56:3
+IP: ::1
+Archivo: errorHandler.js:15
+Severidad: WARN
+Tipo: Ruta no Encontrada
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:25.695] WARN EN BACKEND
+=======================================================
+Endpoint: GET /
+Mensaje: HTTP 404 - 3ms
+IP: ::1
+Severidad: WARN
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:28.092] WARN EN BACKEND
+=======================================================
+Endpoint: GET /
+Mensaje: Ruta no encontrada: GET /
+Stack: Error: Ruta no encontrada: GET /
+        at notFound (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\middleware\errorHandler.js:15:15)
+        at Layer.handle [as handle_request] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\layer.js:95:5)
+        at trim_prefix (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:328:13)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:286:9
+        at router.process_params (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:346:12)
+        at next (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:280:10)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\server.js:56:3
+IP: ::1
+Archivo: errorHandler.js:15
+Severidad: WARN
+Tipo: Ruta no Encontrada
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:33:28.096] WARN EN BACKEND
+=======================================================
+Endpoint: GET /
+Mensaje: HTTP 404 - 3ms
+IP: ::1
+Severidad: WARN
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:17.346] INFO EN BACKEND
+=======================================================
+Mensaje: Servidor backend iniciado en puerto 3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:17.349] INFO EN BACKEND
+=======================================================
+Mensaje: API disponible en http://localhost:3000/api
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:17.350] INFO EN BACKEND
+=======================================================
+Mensaje: WebSocket disponible en ws://localhost:3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:17.352] INFO EN BACKEND
+=======================================================
+Mensaje: Logs backend: logs/backend/
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:17.371] INFO EN BACKEND
+=======================================================
+Mensaje: Conexión a MySQL establecida correctamente
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:22.749] WARN EN BACKEND
+=======================================================
+Endpoint: GET /api
+Mensaje: Ruta no encontrada: GET /api
+Stack: Error: Ruta no encontrada: GET /api
+        at notFound (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\middleware\errorHandler.js:15:15)
+        at Layer.handle [as handle_request] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\layer.js:95:5)
+        at trim_prefix (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:328:13)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:286:9
+        at router.process_params (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:346:12)
+        at next (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:280:10)
+        at C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\express\lib\router\index.js:646:15
+IP: ::1
+Archivo: errorHandler.js:15
+Severidad: WARN
+Tipo: Ruta no Encontrada
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:35:22.764] WARN EN BACKEND
+=======================================================
+Endpoint: GET /api
+Mensaje: HTTP 404 - 19ms
+IP: ::1
+Severidad: WARN
+Código HTTP: 404
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:40.164] INFO EN BACKEND
+=======================================================
+Mensaje: Servidor backend iniciado en puerto 3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:40.167] INFO EN BACKEND
+=======================================================
+Mensaje: API disponible en http://localhost:3000/api
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:40.168] INFO EN BACKEND
+=======================================================
+Mensaje: WebSocket disponible en ws://localhost:3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:40.170] INFO EN BACKEND
+=======================================================
+Mensaje: Logs backend: logs/backend/
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:40.196] INFO EN BACKEND
+=======================================================
+Mensaje: Conexión a MySQL establecida correctamente
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:44.354] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:48:55.964] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 60ms
+IP: ::1
+Body: {"username":"alex","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 20:49:01.381] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 1ms
+IP: ::1
+Body: {"username":"Alex","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 20:50:45.631] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:51:00.169] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:51:01.825] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 20:52:49.353] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:03:04.920] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:04:43.324] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:05:45.755] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:06:36.873] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:07:16.396] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:07:30.061] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:08:16.891] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:08:23.460] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:25.760] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 86ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:30.380] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 95ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:42.872] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 121ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:49:49.080] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 99ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:50:26.197] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 123ms
+IP: ::1
+Body: {"username":"admin@comercializadora.xyz","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:50:30.657] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 98ms
+IP: ::1
+Body: {"username":"admin@comercializadora.xyz","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-01 21:52:22.063] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 98ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-02 16:09:41.719] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 16:09:57.932] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: connect ETIMEDOUT
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 16:10:12.412] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: connect ETIMEDOUT
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 16:10:46.448] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:39.061] INFO EN BACKEND
+=======================================================
+Mensaje: Servidor backend iniciado en puerto 3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:39.171] INFO EN BACKEND
+=======================================================
+Mensaje: API disponible en http://localhost:3000/api
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:39.177] INFO EN BACKEND
+=======================================================
+Mensaje: WebSocket disponible en ws://localhost:3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:39.182] INFO EN BACKEND
+=======================================================
+Mensaje: Logs backend: logs/backend/
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:39.201] ERROR EN BACKEND
+=======================================================
+Mensaje: No se pudo conectar a MySQL al iniciar
+Stack: Error: connect ETIMEDOUT
+        at PoolConnection._handleTimeoutError (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\mysql2\lib\base\connection.js:244:17)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: connection.js:244
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:49.072] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:01:59.084] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:09.089] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:19.106] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:29.115] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:39.120] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:49.128] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:02:59.137] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:09.141] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:19.152] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:29.159] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:39.165] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:49.173] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:57.024] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 17:03:59.173] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:09.223] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:19.193] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:29.197] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:39.213] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:49.222] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:04:59.237] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:09.252] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:19.252] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:29.261] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:39.270] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:49.283] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:05:59.296] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:09.315] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:19.311] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:29.312] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:39.321] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:49.321] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:06:59.333] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:09.341] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:19.344] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:29.356] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:39.379] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:49.380] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:07:59.383] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:09.390] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:19.400] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:29.409] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:39.418] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:49.422] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:08:59.425] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:09.432] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:19.439] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:29.444] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:39.461] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:49.467] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:09:59.476] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:09.513] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:19.485] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:29.489] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:39.506] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:49.501] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:10:59.503] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:09.514] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:19.514] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:29.520] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:39.533] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:49.544] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:11:59.557] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:09.571] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:19.575] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:29.587] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:39.604] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:49.604] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:12:59.609] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:09.669] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:19.634] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:29.634] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:39.634] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:49.640] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:13:59.637] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:09.646] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:25.099] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:29.672] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:39.672] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:50.059] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:14:59.698] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:09.699] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:19.725] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:29.723] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:39.729] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:49.732] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:15:59.738] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:09.751] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:19.772] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:29.788] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:39.788] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:51.313] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:16:59.810] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:09.809] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:19.824] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:29.838] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:41.473] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:49.845] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:17:59.857] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:09.862] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:19.879] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:29.886] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:39.900] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:49.916] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:18:59.919] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:09.924] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:19.936] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:29.931] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:39.947] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:49.944] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:19:59.949] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:09.965] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:19.966] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:29.968] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:39.973] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:49.978] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:20:59.979] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:21:09.989] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:21:19.998] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:21:30.000] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:21:40.005] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:21:50.017] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:00.015] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:10.017] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:20.017] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:30.021] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:40.027] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:22:50.054] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:00.043] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:10.049] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:20.054] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:30.068] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:40.068] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:23:50.081] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:00.084] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:10.083] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:20.088] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:30.092] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:40.098] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:24:50.107] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:00.116] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:10.123] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:20.132] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:30.134] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:40.144] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:25:50.156] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:00.178] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:10.170] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:20.178] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:30.185] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:40.190] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:26:50.201] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:00.204] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:10.216] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:20.206] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:30.215] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:40.220] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:27:50.231] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:00.236] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:10.245] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:20.248] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:30.256] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:40.267] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:28:50.274] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:00.283] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:10.290] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:20.298] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:30.306] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:40.315] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:29:50.320] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:00.326] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:10.354] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:20.336] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:30.347] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:40.364] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:30:50.378] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:00.383] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:10.397] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:20.414] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:30.425] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:40.428] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:31:50.430] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:00.442] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:10.455] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:20.468] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:30.483] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:40.486] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:32:50.503] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:00.520] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:10.525] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:20.537] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:30.549] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:40.561] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:33:50.561] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:00.568] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:10.577] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:20.582] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:30.584] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:40.599] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:34:50.612] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:00.618] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:10.617] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:20.622] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:30.625] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:40.627] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:35:50.629] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:00.632] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:14.553] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: Error: read ECONNRESET
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:20.637] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:30.641] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:40.647] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:36:50.668] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:37:00.675] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:37:10.674] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:37:20.687] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 17:37:30.698] ERROR EN BACKEND
+=======================================================
+Mensaje: Error al emitir notificaciones WebSocket
+Stack: AggregateError: 
+        at Timeout.emitNotificaciones [as _onTimeout] (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\src\utils\socket.js:31:31)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: socket.js:31
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:38.889] INFO EN BACKEND
+=======================================================
+Mensaje: Servidor backend iniciado en puerto 3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:38.932] INFO EN BACKEND
+=======================================================
+Mensaje: API disponible en http://localhost:3000/api
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:38.938] INFO EN BACKEND
+=======================================================
+Mensaje: WebSocket disponible en ws://localhost:3000
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:38.943] INFO EN BACKEND
+=======================================================
+Mensaje: Logs backend: logs/backend/
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:38.958] ERROR EN BACKEND
+=======================================================
+Mensaje: No se pudo conectar a MySQL al iniciar
+Stack: Error: connect ETIMEDOUT
+        at PoolConnection._handleTimeoutError (C:\Users\Display\Desktop\Nueva carpeta (2)\Codigos\proyectos\pep\SIGC-PC\backend\node_modules\mysql2\lib\base\connection.js:244:17)
+        at listOnTimeout (node:internal/timers:605:17)
+        at process.processTimers (node:internal/timers:541:7)
+Archivo: connection.js:244
+Severidad: ERROR
+Tipo: Error del Sistema
+=======================================================
+
+=======================================================
+[2026-07-02 19:54:44.207] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:55:14.284] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:55:31.032] INFO EN BACKEND
+=======================================================
+Mensaje: Cliente WebSocket conectado
+Severidad: INFO
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:25.037] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 99ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:30.127] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 84ms
+IP: ::1
+Body: {"username":"admin","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:34.636] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 93ms
+IP: ::1
+Body: {"username":"admin@comercializadora.xyz","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================
+
+=======================================================
+[2026-07-02 19:59:35.392] WARN EN BACKEND
+=======================================================
+Endpoint: POST /api/auth/login
+Mensaje: HTTP 401 - 93ms
+IP: ::1
+Body: {"username":"admin@comercializadora.xyz","password":"***REDACTED***"}
+Severidad: WARN
+Código HTTP: 401
+=======================================================

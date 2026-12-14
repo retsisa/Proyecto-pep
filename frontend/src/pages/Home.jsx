@@ -267,22 +267,10 @@ function Home() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 text-left">
             <div>
+            </div>
+            <div>
               <h4 className="font-semibold text-white mb-3">Comercializadora XYZ</h4>
               <p className="text-slate-500 leading-relaxed">Comprometidos con la calidad y el mejor servicio.</p>
-            </div>
-            <div>
-              <h4 className="font-semibold text-white mb-3">Contacto</h4>
-              <p className="text-slate-500">+591 12345678</p>
-              <p className="text-slate-500">info@comercializadoraxyz.com</p>
-              <p className="text-slate-500">La Paz, Bolivia</p>
-            </div>
-            <div>
-              <h4 className="font-semibold text-white mb-3">Síguenos</h4>
-              <div className="flex space-x-4">
-                <a href="#" className="text-slate-500 hover:text-purple-400 transition"><i className="fab fa-facebook text-xl"></i></a>
-                <a href="#" className="text-slate-500 hover:text-purple-400 transition"><i className="fab fa-instagram text-xl"></i></a>
-                <a href="#" className="text-slate-500 hover:text-purple-400 transition"><i className="fab fa-whatsapp text-xl"></i></a>
-              </div>
             </div>
           </div>
           <div className="border-t border-white/5 pt-6">
