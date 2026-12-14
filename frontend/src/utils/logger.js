@@ -13,7 +13,7 @@
  *   - Cola de logs pendientes si el backend no está disponible
  */
 
-const API_URL = '/api/log-client-error';
+const API_URL = (import.meta.env.VITE_API_URL || '') + '/api/log-client-error';
 const MAX_QUEUE = 50;
 
 let pendingQueue = [];
