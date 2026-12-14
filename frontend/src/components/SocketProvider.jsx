@@ -8,7 +8,7 @@ export function SocketProvider({ children }) {
   const [connected, setConnected] = useState(false);
 
   useEffect(() => {
-    const s = io('/', { transports: ['websocket', 'polling'] });
+    const s = io(import.meta.env.VITE_API_URL || '/', { transports: ['websocket', 'polling'] });
     s.on('connect', () => {
       setConnected(true);
       try {
